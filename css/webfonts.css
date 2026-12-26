@@ -1,0 +1,40 @@
+/* Self-hosted: the original Adobe webfonts host is gone. Family names match the ones Muse uses in index.css. */
+@font-face
+{
+	font-family: annie-use-your-telescope;
+	font-weight: 400;
+	font-style: normal;
+	src: url("../fonts/annie-use-your-telescope-400.woff2") format("woff2");
+}
+
+@font-face
+{
+	font-family: dosis;
+	font-weight: 300;
+	font-style: normal;
+	src: url("../fonts/dosis-300.woff2") format("woff2");
+}
+
+@font-face
+{
+	font-family: dosis;
+	font-weight: 400;
+	font-style: normal;
+	src: url("../fonts/dosis-400.woff2") format("woff2");
+}
+
+@font-face
+{
+	font-family: gloria-hallelujah;
+	font-weight: 400;
+	font-style: normal;
+	src: url("../fonts/gloria-hallelujah-400.woff2") format("woff2");
+}
+
+@font-face
+{
+	font-family: lobster-two;
+	font-weight: 700;
+	font-style: normal;
+	src: url("../fonts/lobster-two-700.woff2") format("woff2");
+}
